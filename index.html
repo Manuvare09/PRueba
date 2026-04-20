@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus — Información</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">Nexus</div>
+    <ul class="nav__links">
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#features">Servicios</a></li>
+      <li><a href="#stats">Estadísticas</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <span class="hero__badge">Bienvenido a Nexus</span>
+      <h1 class="hero__title">Información clara,<br />diseño sin igual.</h1>
+      <p class="hero__subtitle">
+        Exploramos ideas, compartimos conocimiento y construimos experiencias
+        que marcan la diferencia.
+      </p>
+      <div class="hero__actions">
+        <a href="#about" class="btn btn--primary">Conoce más</a>
+        <a href="#contact" class="btn btn--ghost">Contáctanos</a>
+      </div>
+    </div>
+    <div class="hero__orbs">
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+      <div class="orb orb--3"></div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text">
+          <span class="label">Quiénes somos</span>
+          <h2>Una plataforma hecha<br />con propósito</h2>
+          <p>
+            Nexus nació con la misión de hacer que la información sea accesible,
+            comprensible y visualmente atractiva para todos. Creemos que el
+            conocimiento bien presentado transforma la manera en que aprendemos
+            y tomamos decisiones.
+          </p>
+          <p>
+            Nuestro equipo combina diseño, tecnología y comunicación para crear
+            experiencias digitales que perduran en la memoria de quienes las
+            visitan.
+          </p>
+        </div>
+        <div class="about__visual">
+          <div class="card card--glass">
+            <div class="card__icon">✦</div>
+            <h3>Misión</h3>
+            <p>Democratizar el acceso a información de calidad a través del diseño.</p>
+          </div>
+          <div class="card card--glass card--offset">
+            <div class="card__icon">◈</div>
+            <h3>Visión</h3>
+            <p>Un mundo donde cada persona puede aprender sin barreras visuales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features section">
+    <div class="container">
+      <div class="section__header">
+        <span class="label">Servicios</span>
+        <h2>Lo que ofrecemos</h2>
+        <p>Soluciones diseñadas para comunicar con claridad e impacto.</p>
+      </div>
+      <div class="features__grid">
+        <div class="feature">
+          <div class="feature__icon">⬡</div>
+          <h3>Diseño Editorial</h3>
+          <p>Creamos estructuras visuales que jerarquizan la información de forma intuitiva y elegante.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">◯</div>
+          <h3>Contenido Digital</h3>
+          <p>Redacción y edición de contenidos optimizados para plataformas digitales modernas.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">⬟</div>
+          <h3>Análisis de Datos</h3>
+          <p>Transformamos datos complejos en visualizaciones claras y accionables.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">△</div>
+          <h3>Estrategia</h3>
+          <p>Desarrollamos estrategias de comunicación alineadas con tus objetivos.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">□</div>
+          <h3>Tecnología Web</h3>
+          <p>Desarrollo de plataformas web rápidas, accesibles y estéticamente impecables.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">◇</div>
+          <h3>Consultoría</h3>
+          <p>Asesoría experta para optimizar cómo tu organización comunica su valor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats" class="stats section">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat">
+          <span class="stat__number">12K+</span>
+          <span class="stat__label">Usuarios activos</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">340</span>
+          <span class="stat__label">Proyectos completados</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">98%</span>
+          <span class="stat__label">Satisfacción del cliente</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">6</span>
+          <span class="stat__label">Años de experiencia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="contact__box">
+        <span class="label">Contacto</span>
+        <h2>¿Tienes un proyecto en mente?</h2>
+        <p>Cuéntanos tu idea y construyamos algo extraordinario juntos.</p>
+        <form class="contact__form">
+          <div class="form__row">
+            <input type="text" placeholder="Tu nombre" required />
+            <input type="email" placeholder="Tu correo" required />
+          </div>
+          <textarea rows="4" placeholder="Tu mensaje..."></textarea>
+          <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="nav__logo">Nexus</span>
+        <p>© 2026 Nexus. Todos los derechos reservados.</p>
+        <div class="footer__links">
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
